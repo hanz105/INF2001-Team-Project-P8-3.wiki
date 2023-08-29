@@ -5,8 +5,7 @@ AY2023/24 Trimester 1
 Project Team Charter
 
 Team Name:	Team 3
-
-S/No	Team Members
+<p>Team Members:</p>
 1	Full Name:	Hannah Leong Jia Wen
 	Email:	2202799@sit.singaporetech.edu.sg
 
